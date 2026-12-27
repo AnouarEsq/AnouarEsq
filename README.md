@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/AnouarEsq/AnouarEsq/main/banner.svg?v=2" width="100%" alt="Anouar Essadiq — Cybersecurity-focused Computer Engineering Student | Security first. Intelligent by design." />
+<img src="https://raw.githubusercontent.com/AnouarEsq/AnouarEsq/5e7c7903360612046e0bb55cbdded995c96aaba7/banner.svg" width="100%" alt="Anouar Essadiq — Cybersecurity-focused Computer Engineering Student | Security first. Intelligent by design." />
 
 [![Explore repositories](https://img.shields.io/badge/Explore-Repositories-3E63A8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AnouarEsq?tab=repositories)
 [![Connect on GitHub](https://img.shields.io/github/followers/AnouarEsq?style=for-the-badge&color=7C63B8&label=Followers&logo=github)](https://github.com/AnouarEsq?tab=followers)
