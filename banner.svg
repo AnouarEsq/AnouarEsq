@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="280" viewBox="0 0 1100 280" role="img" aria-labelledby="title desc">
+<title id="title">Anouar Essadiq</title><desc id="desc">Computer engineering student. Software engineering, artificial intelligence and cybersecurity.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0a1023"/><stop offset="1" stop-color="#22143e"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#60a5fa"/><stop offset="1" stop-color="#b794f6"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#6d4de2" stop-opacity=".33"/><stop offset="1" stop-color="#6d4de2" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8ea6e8" stroke-opacity=".09"/></pattern>
+<clipPath id="clip"><rect x="1" y="1" width="1098" height="278" rx="23"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1100" height="280" fill="url(#bg)"/><rect width="1100" height="280" fill="url(#grid)"/>
+<circle cx="890" cy="140" r="320" fill="url(#glow)"/>
+<g fill="none" stroke="#759bf0" stroke-opacity=".35" stroke-width="1.6">
+<path d="M750 2V42L800 92H875L925 142H1100M780 280V232L830 182H920L980 122H1100M1100 36H1010L960 86H915"/>
+<circle cx="925" cy="142" r="58"/><circle cx="925" cy="142" r="82" stroke-dasharray="5 7"/><circle cx="925" cy="142" r="108" stroke-opacity=".18"/>
+</g>
+<g fill="#9ebcff"><circle cx="800" cy="92" r="4"/><circle cx="830" cy="182" r="4"/><circle cx="960" cy="86" r="4"/><circle cx="980" cy="122" r="4"/></g>
+<circle cx="925" cy="142" r="48" fill="#111a34" stroke="url(#accent)" stroke-width="2"/>
+<path d="M917 124l-20 18 20 18m16-36 20 18-20 18" fill="none" stroke="#b4c9ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="925" cy="142" r="59" fill="none" stroke="#a78bfa" stroke-width="2"><animate attributeName="opacity" values=".2;.85;.2" dur="5s" repeatCount="indefinite"/></circle>
+<rect x="46" y="38" width="5" height="201" rx="2.5" fill="url(#accent)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="69" y="64" font-size="15" font-weight="700" letter-spacing="3" fill="#9caee8">COMPUTER ENGINEERING STUDENT</text>
+<text x="66" y="128" font-size="53" font-weight="700" letter-spacing="-1.2" fill="#f4f5ff">Anouar Essadiq</text>
+<text x="69" y="162" font-size="21" fill="#b9b0f4">Building secure, intelligent software.</text>
+<g font-size="13" font-weight="600" fill="#d6dfff">
+<rect x="69" y="194" width="161" height="31" rx="15.5" fill="#182c4f" stroke="#416798"/><text x="149.5" y="214" text-anchor="middle">Software Engineering</text>
+<rect x="241" y="194" width="129" height="31" rx="15.5" fill="#26234b" stroke="#6761a1"/><text x="305.5" y="214" text-anchor="middle">Machine Learning</text>
+<rect x="381" y="194" width="115" height="31" rx="15.5" fill="#27224b" stroke="#7961a9"/><text x="438.5" y="214" text-anchor="middle">Cybersecurity</text>
+</g><text x="69" y="250" font-size="13" fill="#a1acd1">@AnouarEsq  •  Morocco</text>
+</g></g>
+<rect x="1" y="1" width="1098" height="278" rx="23" fill="none" stroke="#45547c" stroke-width="2"/>
+</svg>
