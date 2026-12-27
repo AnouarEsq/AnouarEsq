@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/AnouarEsq/AnouarEsq/main/banner.svg" width="100%" alt="Anouar Essadiq — Computer Engineering Student | Building secure, intelligent software" />
+<img src="https://raw.githubusercontent.com/AnouarEsq/AnouarEsq/main/banner.svg?v=2" width="100%" alt="Anouar Essadiq — Cybersecurity-focused Computer Engineering Student | Security first. Intelligent by design." />
 
 [![Explore repositories](https://img.shields.io/badge/Explore-Repositories-3E63A8?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AnouarEsq?tab=repositories)
 [![Connect on GitHub](https://img.shields.io/github/followers/AnouarEsq?style=for-the-badge&color=7C63B8&label=Followers&logo=github)](https://github.com/AnouarEsq?tab=followers)
@@ -9,17 +9,17 @@
 
 ## About me
 
-I'm Anouar, a computer engineering student at UIASS in Morocco. I enjoy turning technical challenges into reliable software, combining application development, machine learning and information security.
+I'm Anouar, a computer engineering student at UIASS in Morocco with a primary interest in **cybersecurity**. I focus on protecting data and building secure software, while exploring artificial intelligence as a complementary discipline.
 
 - **Currently building:** secure document management and encryption solutions.
-- **Currently exploring:** supervised learning, software architecture and secure systems.
+- **Currently exploring:** applied cryptography, secure system design, access control and machine learning.
 - **Engineering mindset:** simplicity, security, continuous learning and practical impact.
 
-## Engineering focus
+## Engineering focus — security first
 
-| Software engineering | Artificial intelligence | Cybersecurity |
+| Cybersecurity | Software engineering | Artificial intelligence |
 | :--- | :--- | :--- |
-| Backend development, design patterns, databases and web applications. | Data preparation, supervised learning, model evaluation and classification. | Authenticated encryption, access control and audit logging. |
+| Applied cryptography, authenticated encryption, role-based access control and audit logging. | Secure backend development, design patterns, databases and web applications. | Data preparation, supervised learning, model evaluation and classification. |
 
 ## Featured projects
 
